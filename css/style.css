@@ -1,9 +1,21 @@
-body {
-    font-family: Arial, sans-serif;
-    text-align: center;
-    background: #f4f4f4;
+form {
+    width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
 }
 
-h1 {
-    color: blue;
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 10px 20px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
 }
